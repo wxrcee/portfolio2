@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Fejlesző portfólió
+  </title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand text-info fw-bold" href="#"><i class="bi bi-code-slash me-2"></i>Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link text-white active" href="#">Kezdőlap</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="#projektek">Projektek</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="#kapcsolat">Kapcsolat</a></li>
+                    <li class="nav-item ms-md-3 mt-2 mt-md-0">
+                        <button class="btn btn-outline-info btn-sm" onclick="toggleDarkMode()">
+                            <i class="bi bi-moon-stars-fill"></i> Mód
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="bg-light text-center py-5 border-bottom hero-bg">
+        <div class="container my-5 py-3">
+            <h1 class="display-3 fw-bold text-dark animate-fade">Webfejlesztő</h1>
+            <p class="lead text-muted fs-5 mb-4">Modern weboldalak készítése HTML, CSS és Bootstrap segítségével.</p>
+            <a href="#kapcsolat" class="btn btn-primary px-4 py-2 btn-custom shadow">Kapcsolatfelvétel</a>
+        </div>
+    </header>
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Készségek</h2>
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between text-muted small mb-1">
+                            <span><i class="bi bi-filetype-html text-danger me-1"></i> <strong>HTML</strong></span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;"><div class="progress-bar bg-danger" style="width: 90%"></div></div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between text-muted small mb-1">
+                            <span><i class="bi bi-filetype-css text-primary me-1"></i> <strong>CSS</strong></span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;"><div class="progress-bar bg-primary" style="width: 80%"></div></div>
+                    </div>
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between text-muted small mb-1">
+                            <span><i class="bi bi-bootstrap-fill text-purple me-1"></i> <strong>Bootstrap</strong></span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress" style="height: 10px;"><div class="progress-bar bg-purple" style="width: 75%"></div></div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://feasibletechnologies.com/images/programming-logos/html.png" alt="Készségek" class="img-fluid rounded shadow skill-img">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projektek" class="py-5 bg-light-section border-top border-bottom">
+        <div class="container">
+            <h2 class="text-center mb-5 section-title">Projektek</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-0 project-card">
+                        <div class="overflow-hidden"><img src="https://www.webaruhazkeszitesarak.hu/sites/default/files/cikk-kepek/webshop-keszites-inditas.jpg" class="card-img-top zoom-img" alt="Webshop"></div>
+                        <div class="card-body d-flex flex-column text-start">
+                            <h5 class="card-title fw-bold text-dark"><i class="bi bi-cart3 me-2"></i>Webshop</h5>
+                            <p class="card-text text-muted small flex-grow-1">Online bolt Bootstrap használatával.</p>
+                            <a href="#" class="btn btn-primary btn-sm btn-custom align-self-start mt-3">Megnyitás</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-0 project-card">
+                        <div class="overflow-hidden"><img src="https://www.chitkara.edu.in/blogs/wp-content/uploads/2023/09/Blogging-in-Digital-Marketing.jpg" class="card-img-top zoom-img" alt="Blog"></div>
+                        <div class="card-body d-flex flex-column text-start">
+                            <h5 class="card-title fw-bold text-dark"><i class="bi bi-journal-text me-2"></i>Blog</h5>
+                            <p class="card-text text-muted small flex-grow-1">Reszponzív blog layout.</p>
+                            <a href="#" class="btn btn-primary btn-sm btn-custom align-self-start mt-3">Megnyitás</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow border-0 project-card">
+                        <div class="overflow-hidden"><img src="https://hold.hu/lexikon/wp-content/uploads/sites/6/2022/07/portfolio-01.jpg" class="card-img-top zoom-img" alt="Portfolio"></div>
+                        <div class="card-body d-flex flex-column text-start">
+                            <h5 class="card-title fw-bold text-dark"><i class="bi bi-person-badge me-2"></i>Portfolio</h5>
+                            <p class="card-text text-muted small flex-grow-1">Személyes bemutatkozó oldal.</p>
+                            <a href="#" class="btn btn-primary btn-sm btn-custom align-self-start mt-3">Megnyitás</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="kapcsolat" class="py-5">
+        <div class="container" style="max-width: 600px;">
+            <h2 class="text-center mb-4 section-title">Kapcsolat</h2>
+            <p class="text-center text-muted mb-4 small">Email: <a href="mailto:developer@email.com" class="text-decoration-none fw-bold text-primary">developer@email.com</a></p>
+            <form class="p-4 border rounded shadow-sm bg-white form-container">
+                <div class="mb-3 text-start">
+                    <label class="form-label small fw-bold">Név</label>
+                    <input type="text" class="form-control form-control-sm" placeholder="Gipsz Jakab" required>
+                </div>
+                <div class="mb-3 text-start">
+                    <label class="form-label small fw-bold">Üzenet</label>
+                    <textarea class="form-control form-control-sm" rows="3" placeholder="Írj ide..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-success btn-sm w-100 py-2">Üzenet küldése</button>
+            </form>
+        </div>
+    </section>
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container"><p class="mb-0 text-muted small">&copy; 2026 Portfolio</p></div>
+    </footer>
+
+    <script src="https://jsdelivr.net"></script>
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+        }
+    </script>
+</body>
+</html>
